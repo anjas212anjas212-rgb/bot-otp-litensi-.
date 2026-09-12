@@ -4,7 +4,7 @@
 const { Telegraf } = require('telegraf');
 
 // Token Bot Utama Anda
-const TOKEN = "8929699790:AAFRI2MtOeMgEqRNBWTHwizqr2Q3pPcz7jo"; 
+const TOKEN = "8929699790:AAHscSRjBDR1idal2Z8MFZCf4016lyRvsPQ"; 
 const bot = new Telegraf(TOKEN);
 
 // Teks pengumuman murni untuk di dalam popup alert
